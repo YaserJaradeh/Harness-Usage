@@ -2,6 +2,7 @@
 name = "harness-usage"
 version = "0.1.0"
 description = "Local token and cost reports for Codex, Claude Code, and OpenCode"
+authors = [{ name = "Yaser Jaradeh" }]
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
